@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Home Page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/home.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <a href="../html/home.html" class="logo">
+          <img src="../image/logo 33.png" alt="OLD KICK Logo" class="logo-img" />
+        </a>
+        <nav class="nav">
+          <ul class="nav-links">
+            <li><a href="../html/home.html">Home</a></li>
+            <li><a href="../html/product.html">Product</a></li>
+            <li><a href="../html/blog.html">Blog</a></li>
+            <li><a href="../html/research.html">Research</a></li>
+            <li><a href="../html/about.html">About Us</a></li>
+          </ul>
+          <div class="icons">
+            <a href="#" class="cta-button">Search</a>
+            <a href="#" class="cart-icon" onclick="toggleCart(); return false;">
+              <i class="ri-shopping-cart-2-fill"></i>
+              <span class="cart-count">0</span>
+            </a>
+            <a href="../html/login.html" class="cta-button">Login</a>
+            <a href="../html/login.html"><i class="ri-user-line"></i></a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div class="announcement">
+      <p>UPCOMING!</p>
+    </div>
+
+    <div class="main-banner">
+      <video autoplay muted loop playsinline>
+        <source src="../videos/ascis.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+    <section class="design-shoes">
+      <h2>OUR COLLECTION</h2>
+      <div class="gallery">
+        <div class="content">
+          <img
+            src="../image/Timberland Men's Redwood Falls Waterproof Moc-Toe Boot.jpeg"
+            alt=""
+            width="250px"
+            height="200px"
+          />
+          <h3>Moc-Toe boot shoes</h3>
+          <p>Premium waterproof boots for all weather</p>
+          <h6>$1000</h6>
+          <ul class="rating">
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star"></i></li>
+          </ul>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="content">
+          <img
+            src="../image/Adidas Handball Spezial.jpeg"
+            alt="Adidas Handball Spezial"
+            width="250px"
+            height="200px"
+          />
+          <h3>Adidas Handball Spezial</h3>
+          <p>Classic design with modern comfort</p>
+          <h6>$95</h6>
+          <ul class="rating">
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+          </ul>
+          <button class="view-details-btn" onclick="openHomeProductModal()">
+            View Details
+          </button>
+        </div>
+
+        <div class="content">
+          <img
+            src="../image/Dr.Martin Lace Up Boots.jpeg"
+            alt=""
+            width="250px"
+            height="200px"
+          />
+          <h3>Dr. martin Boots shoes</h3>
+          <p>Iconic style with durable construction</p>
+          <h6>$1000</h6>
+          <ul class="rating">
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star"></i></li>
+          </ul>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="content">
+          <img
+            src="../image/Nike Juniper Trail.jpeg"
+            alt=""
+            width="250px"
+            height="200px"
+          />
+          <h3>Nike Air Force 1</h3>
+          <p>Timeless sneaker with premium comfort</p>
+          <h6>$1000</h6>
+          <ul class="rating">
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star checked"></i></li>
+            <li><i class="fa fa-star"></i></li>
+          </ul>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand-section">
+      <h2>OUR BRANDS</h2>
+      <div class="brand-logos">
+        <a
+          href="https://www.nike.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="../image/nikelogo.jpeg" alt="Nike Logo" />
+        </a>
+        <a
+          href="https://www.newbalance.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="../image/new balance logo.jpg" alt="New Balance" />
+        </a>
+        <a
+          href="https://www.puma.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="../image/Pumalogo.jpeg" alt="Puma Logo" />
+        </a>
+        <a
+          href="https://www.adidas.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="../image/adidaslogo.png" alt="addidas Logo" />
+        </a>
+      </div>
+    </section>
+
+    <section class="advertisement">
+      <div class="ad-image">
+        <img src="../image/our top sale.jpeg" alt="Adidas Handball Spezial" />
+      </div>
+      <div class="ad-text">
+        <h2>Handball Spezial</h2>
+        <p>Our Top Sale</p>
+        <button>Shop Now</button>
+      </div>
+    </section>
+
+    <section class="services-section">
+      <h2>OUR SERVICES</h2>
+      <div class="info-section">
+        <div class="info-item">
+          <img
+            src="../image/truck.webp"
+            alt="Transport"
+            width="200px"
+            height="200px"
+          />
+          <p>Transport</p>
+        </div>
+        <div class="info-item">
+          <img
+            src="../image/delivery.jpg"
+            alt="Delivery"
+            width="200px"
+            height="200px"
+          />
+          <p>Delivery</p>
+        </div>
+        <div class="info-item">
+          <img
+            src="../image/world wide.jpeg"
+            alt="World Wide"
+            width="200px"
+            height="200px"
+          />
+          <p>World Wide</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h1 class="logo">OLD KICK</h1>
+          <p>Kicking The Street With Old Vibes.</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="../html/home.html">Home</a>
+            <a href="../html/product.html">Products</a>
+            <a href="../html/blog.html">Blog</a>
+            <a href="../html/about.html">About Us</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Support</h4>
+          <div class="footer-links">
+            <p>Privacy Policy</p>
+            <p>Terms of Use</p>
+            <p>Sitemap</p>
+            <p>Contact Us</p>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Connect With Us</h4>
+          <div class="footer-social">
+            <a
+              href="https://www.instagram.com/old_kick21"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="ri-instagram-line"></i>
+              Instagram
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer">
+              <i class="ri-twitter-x-line"></i>
+              Twitter
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer">
+              <i class="ri-facebook-fill"></i>
+              Facebook
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-credit">
+            <i class="ri-copyright-line"></i>
+            2025 OLD KICK. All rights reserved. Powered by NIKE, ADIDAS, and
+            PUMA.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="modal-body">
+          <div class="modal-image">
+            <div class="main-image">
+              <img
+                src="../image/best box.jpeg"
+                alt="Adidas Handball Spezial"
+                id="mainImage"
+              />
+            </div>
+            <div class="image-gallery">
+              <input
+                type="radio"
+                name="gallery"
+                id="img1"
+                class="gallery-radio"
+                checked
+              />
+              <input
+                type="radio"
+                name="gallery"
+                id="img2"
+                class="gallery-radio"
+              />
+              <input
+                type="radio"
+                name="gallery"
+                id="img3"
+                class="gallery-radio"
+              />
+
+              <label
+                for="img1"
+                class="gallery-item"
+                data-image="../image/best box.jpeg"
+              >
+                <img
+                  src="../image/best box.jpeg"
+                  alt="Adidas Handball Spezial Front"
+                />
+              </label>
+              <label
+                for="img2"
+                class="gallery-item"
+                data-image="../image/best top.jpeg"
+              >
+                <img
+                  src="../image/best top.jpeg"
+                  alt="Adidas Handball Spezial Side"
+                />
+              </label>
+              <label
+                for="img3"
+                class="gallery-item"
+                data-image="../image/best.jpeg"
+              >
+                <img
+                  src="../image/best.jpeg"
+                  alt="Adidas Handball Spezial Back"
+                />
+              </label>
+            </div>
+          </div>
+          <div class="modal-details">
+            <h2>Adidas Handball Spezial</h2>
+            <div class="modal-rating">
+              <ul class="rating">
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+              </ul>
+              <span class="rating-text">5.0 (120 reviews)</span>
+            </div>
+            <div class="modal-price">
+              <h3>$95</h3>
+              <span class="original-price">$120</span>
+              <span class="discount">-20%</span>
+            </div>
+            <div class="modal-description">
+              <h4>Product Description</h4>
+              <p>
+                The Adidas Handball Spezial is a classic indoor court sneaker
+                that combines retro style with modern comfort. Originally
+                designed for handball players, this iconic silhouette has become
+                a streetwear staple.
+              </p>
+              <ul class="features-list">
+                <li>
+                  <i class="fa fa-check"></i> Premium suede and leather upper
+                </li>
+                <li>
+                  <i class="fa fa-check"></i> Comfortable cushioned insole
+                </li>
+                <li><i class="fa fa-check"></i> Durable rubber outsole</li>
+                <li><i class="fa fa-check"></i> Classic T-toe design</li>
+                <li>
+                  <i class="fa fa-check"></i> Available in multiple colors
+                </li>
+              </ul>
+            </div>
+            <div class="modal-sizes">
+              <h4>Available Sizes</h4>
+              <div class="size-options">
+                <button class="size-btn">UK 6</button>
+                <button class="size-btn">UK 7</button>
+                <button class="size-btn">UK 8</button>
+                <button class="size-btn">UK 9</button>
+                <button class="size-btn">UK 10</button>
+                <button class="size-btn">UK 11</button>
+              </div>
+            </div>
+            <div class="modal-actions">
+              <button class="add-to-cart-btn">Add to Cart</button>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/home.js" defer></script>
+    <script src="../js/cart.js" defer></script>
+  </body>
+</html>

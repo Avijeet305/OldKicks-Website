@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Our Products</title>
+    <link rel="stylesheet" href="../css/product.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <script src="/js/product.js" defer></script>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <a href="../html/home.html" class="logo">
+          <img src="../image/logo 33.png" alt="OLD KICK Logo" class="logo-img" />
+        </a>
+        <nav class="nav">
+          <ul class="nav-links">
+            <li><a href="../html/home.html">Home</a></li>
+            <li><a href="../html/product.html">Product</a></li>
+            <li><a href="../html/blog.html">Blog</a></li>
+            <li><a href="../html/research.html">Research</a></li>
+            <li><a href="../html/about.html">About Us</a></li>
+          </ul>
+          <div class="icons">
+            <a href="#" class="cta-button">Search</a>
+            <a href="#" class="cart-icon" onclick="toggleCart(); return false;">
+              <i class="ri-shopping-cart-2-fill"></i>
+              <span class="cart-count">0</span>
+            </a>
+            <a href="../html/login.html" class="cta-button">Login</a>
+            <a href="../html/login.html"><i class="ri-user-line"></i></a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="page-header">
+      <div class="header-content">
+        <h1>Our Products</h1>
+      </div>
+    </section>
+
+    <nav class="category-nav">
+      <div class="category-container">
+        <div class="filter-container">
+          <div class="filter-group">
+            <label for="category-select">Category: </label>
+            <select id="category-select" class="filter-select">
+              <option value="all">All</option>
+              <option value="sneakers">Sneakers</option>
+              <option value="sports">Sports</option>
+              <option value="loafers">Loafers</option>
+              <option value="boots">Boots</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="sort-by">Sort by price</label>
+            <select id="sort-by" class="filter-select">
+              <option value="all">All</option>
+              <option value="price-low">High-Low</option>
+              <option value="price-high">Low-High</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="products-grid">
+      <div class="product-card" data-category="sneakers">
+        <div class="product-image">
+          <img
+            src="../image/Adidas Handball Spezial.jpeg"
+            alt="Adidas Handball Spezial"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>Adidas Handball Spezial</h3>
+        <p>Classic indoor court sneakers</p>
+        <h6>$95</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+        </ul>
+        <button class="view-details-btn" onclick="openProductModal(this)">
+          View Details
+        </button>
+      </div>
+
+      <div class="product-card" data-category="sneakers">
+        <div class="product-image">
+          <img
+            src="../image/Vans Old Skool Shoe.jpeg"
+            alt="Vans Old Skool Shoe"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>Vans Old Skool Shoe</h3>
+        <p>A Classic sneaker made for skateboarding</p>
+        <h6>$65</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star"></i></li>
+        </ul>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="sports">
+        <div class="product-image">
+          <img
+            src="../image/New Balance 550 SL.jpeg"
+            alt="New Balance 550 SL"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>New Balance 550 SL</h3>
+        <p>Shoes perfect for the golf course</p>
+        <h6>$110</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+        </ul>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="loafers">
+        <div class="product-image">
+          <img
+            src="../image/Edric Leather Penny Loafers.jpeg"
+            alt="Edric Leather Penny Loafers"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>Edric Leather Penny Loafers</h3>
+        <p>High quality loafers for a classy looks</p>
+        <h6>$90</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star"></i></li>
+        </ul>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="loafers">
+        <div class="product-image">
+          <img
+            src="../image/Mason Horse Bit Loafers.jpeg"
+            alt="Mason Horse Bit Loafers"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>Mason Horse Bit Loafers</h3>
+        <p>Loafers combining classic and modern style</p>
+        <h6>$95</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star"></i></li>
+        </ul>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="sports">
+        <div class="product-image">
+          <img
+            src="../image/ASICS Gel-Venture 6 Shield.jpeg"
+            alt="ASICS Gel-Venture 6 Shield"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>ASICS Gel-Venture 6 Shield</h3>
+        <p>Comfortable shoes for running and walking</p>
+        <h6>$100</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+        </ul>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="sports">
+        <div class="product-image">
+          <img
+            src="../image/Nike Juniper Trail.jpeg"
+            alt="Nike Juniper Trail"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>Nike Juniper Trail</h3>
+        <p>Trail runnings shoes for everyday use</p>
+        <h6>$70</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star"></i></li>
+        </ul>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="boots">
+        <div class="product-image">
+          <img
+            src="../image/Black Chelsea Boot 80216 Rain.jpeg"
+            alt="Black Chelsea Boot"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>Black Chelsea Boot</h3>
+        <p>Classic Boots with comfort,durability,style</p>
+        <h6>$150</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+        </ul>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="boots">
+        <div class="product-image">
+          <img
+            src="../image/Dr.Martin Lace Up Boots.jpeg"
+            alt="Dr.Martin Lace Up Boots"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>Dr.Martin Lace Up Boots</h3>
+        <p>An iconic piece of footwear</p>
+        <h6>$180</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star"></i></li>
+        </ul>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="boots">
+        <div class="product-image">
+          <img
+            src="../image/Timberland Men's Redwood Falls Waterproof Moc-Toe Boot.jpeg"
+            alt="Timberland Boot"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>Timberland Moc-Toe Boot</h3>
+        <p>Premium waterproof work boots</p>
+        <h6>$200</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+        </ul>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="sneakers">
+        <div class="product-image">
+          <img
+            src="../image/Puma Speedcat OGs.jpeg"
+            alt="Puma Speedcat OGs"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>Puma Speedcat OGs</h3>
+        <p>Sneakers inspired by motorsports</p>
+        <h6>$75</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star"></i></li>
+        </ul>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="loafers">
+        <div class="product-image">
+          <img
+            src="../image/Westpart Penny Loafers.jpeg"
+            alt="Westpart Penny Loafers"
+            width="250px"
+            height="200px"
+          />
+        </div>
+        <h3>Westpart Penny Loafers</h3>
+        <p></p>
+        <h6>$85</h6>
+        <ul class="rating">
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star checked"></i></li>
+          <li><i class="fa fa-star"></i></li>
+        </ul>
+        <button class="buy-now">Buy Now</button>
+      </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="modal-body">
+          <div class="modal-image">
+            <div class="main-image">
+              <img src="" alt="Product Image" id="modalMainImage" />
+            </div>
+            <div class="image-gallery">
+              <input
+                type="radio"
+                name="gallery"
+                id="img1"
+                class="gallery-radio"
+                checked
+              />
+              <input
+                type="radio"
+                name="gallery"
+                id="img2"
+                class="gallery-radio"
+              />
+              <input
+                type="radio"
+                name="gallery"
+                id="img3"
+                class="gallery-radio"
+              />
+
+              <label
+                for="img1"
+                class="gallery-item"
+                data-image="../image/best box.jpeg"
+              >
+                <img src="../image/best box.jpeg" alt="Product Front" />
+              </label>
+              <label
+                for="img2"
+                class="gallery-item"
+                data-image="../image/best top.jpeg"
+              >
+                <img src="../image/best top.jpeg" alt="Product Side" />
+              </label>
+              <label
+                for="img3"
+                class="gallery-item"
+                data-image="../image/best.jpeg"
+              >
+                <img src="../image/best.jpeg" alt="Product Back" />
+              </label>
+            </div>
+          </div>
+          <div class="modal-details">
+            <h2 id="modalProductName"></h2>
+            <div class="modal-rating">
+              <ul class="rating" id="modalRating"></ul>
+              <span class="rating-text">5.0 (120 reviews)</span>
+            </div>
+            <div class="modal-price">
+              <h3 id="modalPrice"></h3>
+              <span class="original-price" id="modalOriginalPrice"></span>
+              <span class="discount" id="modalDiscount"></span>
+            </div>
+            <div class="modal-description">
+              <h4>Product Description</h4>
+              <p id="modalDescription"></p>
+              <ul class="features-list">
+                <li>
+                  <i class="fa fa-check"></i> Premium suede and leather upper
+                </li>
+                <li>
+                  <i class="fa fa-check"></i> Comfortable cushioned insole
+                </li>
+                <li><i class="fa fa-check"></i> Durable rubber outsole</li>
+                <li><i class="fa fa-check"></i> Classic T-toe design</li>
+                <li>
+                  <i class="fa fa-check"></i> Available in multiple colors
+                </li>
+              </ul>
+            </div>
+            <div class="modal-sizes">
+              <h4>Available Sizes</h4>
+              <div class="size-options">
+                <button class="size-btn">UK 6</button>
+                <button class="size-btn">UK 7</button>
+                <button class="size-btn">UK 8</button>
+                <button class="size-btn">UK 9</button>
+                <button class="size-btn">UK 10</button>
+                <button class="size-btn">UK 11</button>
+              </div>
+            </div>
+            <div class="modal-actions">
+              <button class="add-to-cart-btn">Add to Cart</button>
+              <button class="buy-now-btn">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h1 class="logo">OLD KICK</h1>
+          <p>Kicking The Street With Old Vibes.</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="../html/home.html">Home</a>
+            <a href="../html/product.html">Products</a>
+            <a href="../html/blog.html">Blog</a>
+            <a href="../html/about.html">About Us</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Support</h4>
+          <div class="footer-links">
+            <p>Privacy Policy</p>
+            <p>Terms of Use</p>
+            <p>Sitemap</p>
+            <p>Contact Us</p>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Connect With Us</h4>
+          <div class="footer-social">
+            <a
+              href="https://www.instagram.com/old_kick21"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="ri-instagram-line"></i>
+              Instagram
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer">
+              <i class="ri-twitter-x-line"></i>
+              Twitter
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer">
+              <i class="ri-facebook-fill"></i>
+              Facebook
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-credit">
+            <i class="ri-copyright-line"></i>
+            2025 OLD KICK. All rights reserved. Powered by NIKE, ADIDAS, and
+            PUMA.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/product.js" defer></script>
+    <script src="../js/cart.js" defer></script>
+  </body>
+</html>

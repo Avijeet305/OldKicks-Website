@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Old Kick - Vintage Sneaker Store" />
+    <title>Old Kick - About Us</title>
+    <link rel="stylesheet" href="../css/about.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <script src="../js/about.js" defer></script>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <a href="../html/home.html" class="logo">
+          <img src="../image/logo 33.png" alt="OLD KICK Logo" class="logo-img" />
+        </a>
+        <nav class="nav">
+          <ul class="nav-links">
+            <li><a href="../html/home.html">Home</a></li>
+            <li><a href="../html/product.html">Product</a></li>
+            <li><a href="../html/blog.html">Blog</a></li>
+            <li><a href="../html/research.html">Research</a></li>
+            <li><a href="../html/about.html">About Us</a></li>
+          </ul>
+          <div class="icons">
+            <a href="#" class="cta-button">Search</a>
+            <a href="cart.html" class="cart-icon">
+              <i class="ri-shopping-cart-2-fill"></i>
+              <span class="cart-count">0</span>
+            </a>
+            <a href="../html/login.html" class="cta-button">Login</a>
+            <a href="../html/login.html"><i class="ri-user-line"></i></a>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="head">
+        <h2>ABOUT US</h2>
+        <div class="slogan">Kicking The Street With Old Vibes</div>
+      </section>
+
+      <section class="Members">
+        <h3>Meet Our Members</h3>
+        <div class="mem" style="cursor: pointer" onclick="showCV('khanuma')">
+          <img src="../image/khanuma.jpeg" alt="Khanuma Rai" class="img" />
+          <p>Khanuma Rai</p>
+          <span class="view-cv">Click to view CV</span>
+        </div>
+
+        <div class="mem" style="cursor: pointer" onclick="showCV('asmita')">
+          <img src="../image/asmita.jpeg" alt="Asmita Shahi" class="img" />
+          <p>Asmita Shahi</p>
+          <span class="view-cv">Click to view CV</span>
+        </div>
+
+        <div class="mem" style="cursor: pointer" onclick="showCV('alox')">
+          <img src="../image/alox.jpeg" alt="Alox Rai" class="img" />
+          <p>Alox Rai</p>
+          <span class="view-cv">Click to view CV</span>
+        </div>
+
+        <div class="mem" style="cursor: pointer" onclick="showCV('aarav')">
+          <img src="../image/aarav.jpeg" alt="Aarav Dhakal" class="img" />
+          <p>Aarav Dhakal</p>
+          <span class="view-cv">Click to view CV</span>
+        </div>
+
+        <div class="mem" style="cursor: pointer" onclick="showCV('avijeet')">
+          <img src="../image/avijeet.jpeg" alt="Avijeet Shah" class="img" />
+          <p>Avijeet Shah</p>
+          <span class="view-cv">Click to view CV</span>
+        </div>
+      </section>
+
+      <section class="info">
+        <div class="info1">
+          <h3>Who are we?</h3>
+          <div class="truncated-text">
+            <p></p>
+          </div>
+          <button
+            class="see-more-btn"
+            onclick="this.nextElementSibling.showModal()"
+          >
+            See More
+          </button>
+          <dialog>
+            <h3>Who are we?</h3>
+            <p>
+              We are Old Kick, an e-commerce website which provides old and vintage vibes to the customers.
+              We sell different shoe products that are vintage and comfortable to wear.
+              On this era of modern trends, we decided to create Old Kick to bring back the vintage trends in this modern era.
+              We also make sure to connect the customers with us through this site and provide all the basic vibes. 
+              
+          
+            </p>
+            <button onclick="this.closest('dialog').close()">Close</button>
+          </dialog>
+        </div>
+
+        <div class="info2">
+          <h3>How we work</h3>
+          <div class="truncated-text">
+            <p></p>
+          </div>
+          <button
+            class="see-more-btn"
+            onclick="this.nextElementSibling.showModal()"
+          >
+            See More
+          </button>
+          <dialog>
+            <h3>How we work</h3>
+            <p>
+              At Old Kick, we carefully source authentic vintage sneakers from
+              around the world. Each pair is passed through various process to provide original, authentic and vintage 
+              product to our customers. Customers can place orders through our website, we immediately dispatch our 
+              products to our customers.
+            </p>
+            <button onclick="this.closest('dialog').close()">Close</button>
+          </dialog>
+        </div>
+
+        <div class="info3">
+          <h3>Why Old Kick</h3>
+          <div class="truncated-text">
+            <p></p>
+          </div>
+          <button
+            class="see-more-btn"
+            onclick="this.nextElementSibling.showModal()"
+          >
+            See More
+          </button>
+          <dialog>
+            <h3>Why Old Kick</h3>
+            <p>
+              Choose Old Kick for our commitment to authenticity, quality, and
+              customer satisfaction. We also offer worldwide shipping. We provide vintage
+              products in affordable prices and premium quality. We also give full attention
+              to our customers feedback. We respect our customer's choices.
+            </p>
+            <button onclick="this.closest('dialog').close()">Close</button>
+          </dialog>
+        </div>
+      </section>
+
+      <section class="feedback">
+        <h2>Get in Touch</h2>
+        <p>We'd love to hear from you!</p>
+        <form id="feedbackForm" onsubmit="return handleFeedback(event)">
+          <input
+            type="text"
+            id="feedbackName"
+            placeholder="Your Name"
+            required
+          />
+          <input
+            type="email"
+            id="feedbackEmail"
+            placeholder="Your Email"
+            required
+          />
+          <textarea
+            id="feedbackMessage"
+            placeholder="Your Message"
+            required
+          ></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h1 class="logo">OLD KICK</h1>
+          <p>Kicking The Street With Old Vibes.</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="../html/home.html">Home</a>
+            <a href="../html/product.html">Products</a>
+            <a href="../html/blog.html">Blog</a>
+            <a href="../html/about.html">About Us</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Support</h4>
+          <div class="footer-links">
+            <p>Privacy Policy</p>
+            <p>Terms of Use</p>
+            <p>Sitemap</p>
+            <p>Contact Us</p>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Connect With Us</h4>
+          <div class="footer-social">
+            <a
+              href="https://www.instagram.com/old_kick21"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="ri-instagram-line"></i>
+              Instagram
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer">
+              <i class="ri-twitter-x-line"></i>
+              Twitter
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer">
+              <i class="ri-facebook-fill"></i>
+              Facebook
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-credit">
+            <i class="ri-copyright-line"></i>
+            2025 OLD KICK. All rights reserved. Powered by NIKE, ADIDAS, and
+            PUMA.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <style>
+dialog {
+  padding: 2.5rem;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  height: 50vh; 
+  width: 50vw;       
+  background: white;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3000;
+}
+
+
+
+      dialog::backdrop {
+        background-color: rgba(0, 0, 0, 0.5);
+      }
+
+      dialog h3 {
+        margin-top: 0;
+        color: #333;
+      }
+
+      dialog p {
+        margin: 1rem 0;
+        line-height: 1.6;
+      }
+
+    
+      dialog button {
+  display: block;
+  margin: 2rem auto 0 auto; /* Adds space above and centers horizontally */
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: background-color 0.3s ease;
+}
+
+
+dialog button:hover {
+  background-color: #555;
+}
+
+
+
+
+dialog button:hover {
+  background-color: #555;
+}
+
+      
+    </style>
+  </body>
+</html>
